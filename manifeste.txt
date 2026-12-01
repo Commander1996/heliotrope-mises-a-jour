@@ -1,0 +1,2 @@
+version=0.5.1
+url=https://raw.githubusercontent.com/Commander1996/heliotrope-mises-a-jour/main/heliotrope-0.5.1.bin
