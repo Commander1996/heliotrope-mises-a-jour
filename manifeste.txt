@@ -1,5 +1,5 @@
-version=0.6.37
-url=https://raw.githubusercontent.com/Commander1996/heliotrope-mises-a-jour/main/heliotrope-0.6.37.bin
+version=0.6.38
+url=https://raw.githubusercontent.com/Commander1996/heliotrope-mises-a-jour/main/heliotrope-0.6.38.bin
 appli_version=0.2.32
 appli_url=https://raw.githubusercontent.com/Commander1996/heliotrope-mises-a-jour/main/heliotrope-0.2.32.apk
 appli_windows_version=0.2.32
